@@ -1,6 +1,6 @@
 import React from "react";
 import "./Github.scss";
-import MacWindows from "../Windows/MacWindows";
+import MacWindows from "../MacWindows";
 
 const Github = ({ projectData = [] }) => {
   console.log(projectData);
@@ -33,7 +33,7 @@ const Github = ({ projectData = [] }) => {
                 Repository
               </a>
 
-              {elem.demolink ? (
+            {elem.demolink ? (
     <a href={elem.demolink} target="_blank" rel="noopener noreferrer">
       Demo
     </a>

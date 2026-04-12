@@ -56,4 +56,13 @@
   display: flex;
   overflow: hidden;
   min-height: 0;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #666;
+  border-radius: 10px;
 }/*# sourceMappingURL=MacWindows.css.map */
