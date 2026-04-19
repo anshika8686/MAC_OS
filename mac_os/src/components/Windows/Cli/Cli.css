@@ -1,0 +1,15 @@
+.terminal-window {
+  flex: 1;
+  height: 100%;
+  width: 100%;
+}
+
+[name=react-console-emulator] {
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: 100% !important;
+}
+
+[name=react-console-emulator__content] {
+  height: 100% !important;
+}/*# sourceMappingURL=Cli.css.map */

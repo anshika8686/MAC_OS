@@ -8,6 +8,8 @@ import Github from './components/Windows/Github/github'
 import Pdfviewer from './components/Windows/Pdfviewer/Pdfviewer'
 import Spotify from './components/Windows/Spotify/Spotify'
 import Calender from './components/Windows/Calender/Calender'
+import Cli from './components/Windows/Cli/Cli'
+
 
 
 const App = () => {
@@ -18,7 +20,9 @@ const App = () => {
       <Notes/>
       <Pdfviewer/>
       <Spotify/>
-      <Calender/>
+      <Cli/>
+      {/* <Calender/> */}
+     
       <Footer/>
     </div>
   )
